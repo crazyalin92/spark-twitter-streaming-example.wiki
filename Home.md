@@ -4,4 +4,6 @@ These instructions will not require you to provide your Twitter username/passwor
 
 1) Open [Twitter’s Application Settings page](https://dev.twitter.com/apps). This page lists the set of Twitter-based applications that you own and have already created consumer keys and access tokens for. This list will be empty if you have never created any applications.And fill up all required fields:![Create Twitter Appp](https://github.com/crazyalin92/spark-twitter-streaming-example/blob/master/img/twitter1.png)
 
+2)You should be able to see the API key and the API secret that have been generated. To generate the access token and the access token secret, click on the “Create my access token” button at the bottom of the page (marked in red in the figure below). Note that there will be a small green confirmation at the top of the page saying that the token has been generated.:![Create Twitter Appp](https://github.com/crazyalin92/spark-twitter-streaming-example/blob/master/img/twitter3.png)
+
 
